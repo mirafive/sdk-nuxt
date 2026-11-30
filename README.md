@@ -1,3 +1,5 @@
+> **Moved.** This package now lives in [mirafive/sdk-js](https://github.com/mirafive/sdk-js/tree/main/packages/nuxt). This repository is archived: open issues and pull requests there.
+
 # @mirafive/nuxt
 
 MIRA FIVE for Nuxt 3 and 4: one module line for consent-aware analytics in the browser and
